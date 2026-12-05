@@ -1,0 +1,4 @@
+learning_product_type,program_count,catalog_share_pct,total_enrollments,median_enrollments,avg_rating,median_est_hours,programs_with_outcome_data,avg_new_career_starts_pct,avg_pay_or_promo_pct
+Course,666,66.6,60328700.0,43000.0,4.7,15.0,0.0,,
+Specialization,320,32.0,30794600.0,43500.0,4.62,80.0,236.0,51.6,30.6
+Professional Certificate,14,1.4,2330500.0,140000.0,4.71,112.0,8.0,39.5,34.9

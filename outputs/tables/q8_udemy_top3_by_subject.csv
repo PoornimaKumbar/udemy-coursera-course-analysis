@@ -1,0 +1,13 @@
+subject,rank_in_subject,course_title,is_paid,price,num_subscribers,num_reviews,est_gross_revenue_usd
+Business Finance,1,Bitcoin or How I Learned to Stop Worrying and Love Crypto,False,0,65576,936,0.0
+Business Finance,2,Accounting in 60 Minutes - A Brief Introduction,False,0,56659,4397,0.0
+Business Finance,3,Stock Market Investing for Beginners,False,0,50855,2698,0.0
+Graphic Design,1,Photoshop In-Depth: Master all of Photoshop's Tools Easily,False,0,53851,1779,0.0
+Graphic Design,2,Figure Drawing From Life Using The Reilly Technique.,False,0,47811,1041,0.0
+Graphic Design,3,Professional Logo Design in Adobe Illustrator,False,0,44044,1563,0.0
+Musical Instruments,1,Free Beginner Electric Guitar Lessons,False,0,101154,1042,0.0
+Musical Instruments,2,Pianoforall - Incredible New Way To Learn Piano & Keyboard,True,200,75499,7676,15099800.0
+Musical Instruments,3,Getting Started with Playing Guitar,False,0,47652,1141,0.0
+Web Development,1,Learn HTML5 Programming From Scratch,False,0,268923,8629,0.0
+Web Development,2,Coding for Entrepreneurs Basic,False,0,161029,279,0.0
+Web Development,3,The Web Developer Bootcamp,True,200,121584,27445,24316800.0

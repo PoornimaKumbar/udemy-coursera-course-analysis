@@ -1,0 +1,16 @@
+enrollment_rank,partner,program_count,total_enrollments,median_enrollments,avg_rating,avg_new_career_starts_pct
+1,University of Michigan,44,7584200.0,38000.0,4.73,49.9
+2,University of Pennsylvania,64,6038700.0,49500.0,4.71,54.5
+3,Stanford University,20,5673000.0,81000.0,4.75,56.0
+4,Johns Hopkins University,31,4550400.0,48000.0,4.65,42.5
+5,Yale University,19,4425400.0,76000.0,4.84,
+6,"University of California, Irvine",29,4329500.0,82000.0,4.61,55.2
+7,Duke University,29,4129000.0,130000.0,4.64,46.4
+8,Google Cloud,41,3685600.0,25000.0,4.59,49.9
+9,deeplearning.ai,17,3075200.0,100000.0,4.75,40.5
+10,IBM,26,2890000.0,71000.0,4.58,44.0
+11,Georgia Institute of Technology,10,1900000.0,105000.0,4.67,67.0
+12,University of Illinois at Urbana-Champaign,28,1892800.0,35500.0,4.66,51.9
+13,University of Virginia,20,1777000.0,69500.0,4.69,67.0
+14,"University of California, Davis",24,1615200.0,68000.0,4.61,49.8
+15,Berklee College of Music,14,1470000.0,70500.0,4.8,57.4

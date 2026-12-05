@@ -1,0 +1,5 @@
+subject,course_count,catalog_share_pct,free_courses,avg_paid_price_usd,total_subscribers,subscriber_share_pct,median_subscribers,total_est_gross_revenue_usd,revenue_share_pct,avg_duration_hours,avg_review_conversion_pct
+Web Development,1199,32.7,133.0,86.65,7937287.0,67.7,2412.0,627597400.0,71.2,5.6,5.41
+Business Finance,1191,32.4,96.0,74.72,1868711.0,16.0,486.0,123735315.0,14.0,3.56,7.48
+Graphic Design,602,16.4,35.0,61.46,1063148.0,9.1,386.0,76983170.0,8.7,3.59,8.48
+Musical Instruments,680,18.5,46.0,53.15,846689.0,7.2,138.0,53359055.0,6.1,2.85,6.93

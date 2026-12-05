@@ -1,0 +1,5 @@
+price_tier,course_count,course_share_pct,total_subscribers,avg_subscribers,median_subscribers,median_reviews,avg_review_conversion_pct,total_est_gross_revenue_usd
+Free ($0),310,8.4,3575525.0,11534.0,4870.0,120.0,3.1,0.0
+Premium ($121-$200),651,17.7,3359557.0,5161.0,1552.0,42.0,7.28,624414810.0
+Mid-Tier ($51-$120),682,18.6,1869609.0,2741.0,1064.0,26.0,7.21,165570200.0
+Budget ($1-$50),2029,55.3,2911144.0,1435.0,387.0,10.0,7.18,91689930.0

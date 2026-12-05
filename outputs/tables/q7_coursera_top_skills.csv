@@ -1,0 +1,21 @@
+skill,course_count,total_enrolled_reach,median_course_enrollment,avg_rating,avg_new_career_starts_pct
+Python Programming,49,10919800.0,110000.0,4.61,48.4
+Machine Learning,45,9635700.0,69000.0,4.54,47.9
+Communication,48,7654200.0,68500.0,4.67,58.1
+Data Analysis,54,7646400.0,87500.0,4.6,51.6
+Computer Programming,20,5265000.0,130000.0,4.65,47.7
+Artificial Neural Network,7,5228000.0,250000.0,4.79,39.5
+Writing,22,4855300.0,130000.0,4.67,55.9
+Data Science,22,4647700.0,155000.0,4.51,43.2
+Debugging,16,4462100.0,310000.0,4.66,43.2
+Data Visualization (DataViz),35,4342000.0,87000.0,4.6,51.1
+R Programming,21,4269200.0,140000.0,4.58,47.8
+Python Syntax And Semantics,8,4022000.0,195000.0,4.79,52.0
+SQL,14,3902000.0,155000.0,4.66,48.4
+Data Structure,9,3658000.0,310000.0,4.72,49.3
+Marketing,31,3449200.0,65500.0,4.7,60.3
+Regression Analysis,14,3357000.0,195000.0,4.55,45.5
+Google Cloud Platform,22,3321500.0,103000.0,4.62,48.0
+Meditation,5,3321000.0,190000.0,4.76,
+Gratitude,6,3303000.0,140500.0,4.82,80.0
+Cloud Computing,23,3295400.0,120000.0,4.61,50.9
