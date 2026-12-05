@@ -1,5 +1,7 @@
 # Udemy & Coursera Online Course Market Analysis
 
+**[View Live Interactive Dashboard](https://poornimakumbar.github.io/udemy-coursera-course-analysis/outputs/dashboard.html)** | **[Explore EDA Notebook](notebooks/Udemy_Coursera_EDA.ipynb)** | **[SQL Queries](sql/analysis_queries.sql)**
+
 An end-to-end **Data Analyst Portfolio Project** analyzing course supply, learner demand, pricing dynamics, partner ecosystems, and high-demand skills across **4,672 courses** (**3,672 Udemy** + **1,000 Coursera**) totaling **105.17M+ enrollments/subscribers**.
 
 Designed to showcase practical data analytics skills for **Data Analyst Intern** roles:
